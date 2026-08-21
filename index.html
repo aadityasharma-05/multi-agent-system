@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AI Research Agent</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/style.css">
+  </head>
+  <body>
+    <header class="hero">
+      <h1>AI Research Agent</h1>
+      <p>Enter a topic to generate a comprehensive, AI-driven research report in seconds.</p>
+    </header>
+
+    <main class="container">
+      <form id="searchForm" class="search-box">
+        <input type="text" id="topicInput" placeholder="Enter research topic (e.g. History of FC Barcelona)..." required />
+        <button type="submit" id="submitBtn">
+          <span>Research</span>
+        </button>
+      </form>
+
+      <div id="loadingState" class="loading-state hidden">
+        <div class="spinner"></div>
+        <p>Agents are researching and drafting your report... this usually takes 15-30 seconds.</p>
+      </div>
+
+      <div id="errorState" class="error-state hidden"></div>
+
+      <div id="resultsContainer" class="results-container hidden">
+        <div class="tabs">
+          <button class="tab-btn active" data-tab="report">Final Report</button>
+          <button class="tab-btn" data-tab="sources">Search & Sources</button>
+          <button class="tab-btn" data-tab="feedback">Critic Feedback</button>
+        </div>
+        
+        <div class="tab-content active" id="report"></div>
+        <div class="tab-content" id="sources"></div>
+        <div class="tab-content" id="feedback"></div>
+      </div>
+    </main>
+    <script type="module" src="/main.js"></script>
+  </body>
+</html>
